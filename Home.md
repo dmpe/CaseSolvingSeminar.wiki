@@ -10,15 +10,15 @@ Welcome to the CaseSolvingSeminar wiki!
 
 `sudo apt-get install r-base r-base-dev`
 
-`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9 `
+`sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys E084DAB9`
 
 **Nginx**
+[http://sourcedigit.com/17648-install-nginx-web-server-on-ubuntu-15-10/](http://sourcedigit.com/17648-install-nginx-web-server-on-ubuntu-15-10/)
 
-`
- sudo -s
- nginx=development 
- add-apt-repository ppa:nginx/$nginx
- apt-get update
- apt-get install nginx
-`
+`sudo -s`
+`nginx=development`
+`add-apt-repository ppa:nginx/$nginx`
+`sudo apt-get update`
+`sudo apt-get install nginx`
+
 
