@@ -1,4 +1,5 @@
 Welcome to the CaseSolvingSeminar wiki!
+Testing Webhook
 
 ### Server Installation
 
